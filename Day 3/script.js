@@ -1,0 +1,4 @@
+
+function printResume() {
+    window.print();
+}
